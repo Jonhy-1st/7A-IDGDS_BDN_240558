@@ -7,7 +7,7 @@ const { parseDump } = require('./diccionario_core.js');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const DEFAULT_SOURCE = path.join(ROOT, 'Practica04', 'backups', 'Respaldo_240558_final.sql');
-const CANDIDATE = path.join(ROOT, '.archify', 'erd-respaldo-240558-final-20261121-1700', 'candidate.json');
+const DEFAULT_CANDIDATE = path.join(ROOT, '.archify', 'erd-db-test-20261202-173000', 'candidate.json');
 const ENTITY_WIDTHS = {
   tb_order_cancellations: 263, tb_payments: 302, tb_refunds: 257, tb_returns: 309,
   tb_shipments: 282, tb_user_addresses: 277, tbd_address_components: 269,
@@ -44,6 +44,7 @@ const domains = [
 
 function main() {
   const sourcePath = process.argv[2] ? path.resolve(ROOT, process.argv[2]) : DEFAULT_SOURCE;
+  const candidatePath = process.argv[3] ? path.resolve(ROOT, process.argv[3]) : DEFAULT_CANDIDATE;
   if (!fs.existsSync(sourcePath)) throw new Error(`No se encontró el respaldo: ${sourcePath}`);
   const sql = fs.readFileSync(sourcePath, 'utf8');
   const schema = parseDump(sql);
@@ -119,13 +120,14 @@ function main() {
       } : {})
     };
   }).filter(Boolean));
+  const sourceName = path.relative(ROOT, sourcePath).split(path.sep).join('/');
 
   const candidate = {
     schema_version: 1,
     diagram_type: 'erd',
     meta: {
       title: 'Modelo relacional de db_test',
-      subtitle: 'Respaldo final · 27 tablas · 234 campos',
+      subtitle: `Respaldo local ${path.basename(sourcePath)} | ${schema.tables.length} tablas | ${schema.totalColumns} campos`,
       locale: 'es',
       output: 'docs/diagrama/index.html',
       visual_preset: 'blueprint',
@@ -156,19 +158,19 @@ function main() {
       dot: 'cyan',
       title: 'Fuente y referencias internas',
       items: [
-        'Estructura tomada de Practica04/backups/Respaldo_240558_final.sql.',
-        'Se muestran 27 tablas, 234 columnas y 34 claves foráneas declaradas.',
-        'Las filas INSERT se indican como conteos del respaldo; no representan consultas en vivo.',
+        `Estructura tomada del respaldo local ${sourceName}; el archivo no se publica porque contiene datos de cuenta.`,
+        `Muestra ${schema.tables.length} tablas, ${schema.totalColumns} campos y ${schema.totalForeignKeys} claves foraneas declaradas.`,
+        `${schema.totalInsertRows.toLocaleString('es-MX')} filas INSERT son conteos del respaldo, no consultas en vivo.`,
         'Para mantener las tablas legibles, los campos ENUM muestran el tipo; sus valores completos están en el diccionario interactivo.',
         'tbc_categories.sup_id_category modela categorías padre e hija; tbd_address_components.address_sup_ID modela componentes de domicilio anidados.'
       ]
     }]
   };
 
-  fs.mkdirSync(path.dirname(CANDIDATE), { recursive: true });
-  fs.writeFileSync(CANDIDATE, `${JSON.stringify(candidate, null, 2)}\n`, 'utf8');
+  fs.mkdirSync(path.dirname(candidatePath), { recursive: true });
+  fs.writeFileSync(candidatePath, `${JSON.stringify(candidate, null, 2)}\n`, 'utf8');
   console.log(`Esquema: ${schema.tables.length} tablas, ${schema.totalColumns} campos, ${relationships.length} relaciones.`);
-  console.log(`Candidato: ${path.relative(ROOT, CANDIDATE)}`);
+  console.log(`Candidato: ${path.relative(ROOT, candidatePath)}`);
   console.log(`Salida: ${candidate.meta.output}`);
 }
 

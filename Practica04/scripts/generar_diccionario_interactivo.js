@@ -211,7 +211,7 @@ function makeOverview(schema, sourceName, hash) {
   const unresolved = fks.filter(fk => !schema.tables.some(table => table.name === fk.referencedTable));
   const lines = [
     `# Diccionario técnico de \`${schema.database}\``, '',
-    `Fuente: respaldo SQL [${sourceName}](../backups/${encodeURIComponent(sourceName).replace(/%2F/g, '/')}).`,
+    `Fuente: respaldo SQL local \`${sourceName}\`; el archivo completo no se publica porque contiene datos de cuenta.`,
     `Huella SHA-256 del archivo: \`${hash}\`.`,
     '- Este documento se genera desde el respaldo indicado. Sus conteos describen ese archivo, no una consulta en vivo.',
     'Esta ficha resume exclusivamente declaraciones y sentencias encontradas en ese respaldo. No documenta reglas funcionales que no estén expresadas en el DDL.', '',
@@ -319,7 +319,9 @@ function main() {
   fs.writeFileSync(path.join(OUTPUT, 'diccionario.html'), html, 'utf8');
   writePagesCopy(html);
   const normalizedInput = path.resolve(input).toLowerCase();
-  if (normalizedInput === path.resolve(REFERENCE).toLowerCase()) {
+  const updateReference = normalizedInput === path.resolve(REFERENCE).toLowerCase()
+    || process.argv.includes('--update-reference');
+  if (updateReference) {
     writeReferenceDocs(schema, path.basename(input), sourceHash);
     // La generacion por practica no modifica el sitio global de Pages.
   }
@@ -328,7 +330,7 @@ function main() {
   console.log(`Esquema ${schema.database}: ${schema.tables.length} tablas, ${schema.totalColumns} campos, ${schema.totalForeignKeys} FKs, ${schema.totalInsertRows} filas en INSERT.`);
   console.log(`CSV: ${path.relative(ROOT, path.join(OUTPUT, 'campos.csv'))}`);
   console.log(`HTML: ${path.relative(ROOT, path.join(OUTPUT, 'diccionario.html'))}`);
-  if (normalizedInput === path.resolve(REFERENCE).toLowerCase()) console.log(`Documentación de referencia actualizada: ${path.relative(ROOT, DOCS)}`);
+  if (updateReference) console.log(`Documentación de referencia actualizada: ${path.relative(ROOT, DOCS)}`);
   else console.log(`La fuente no es el respaldo de referencia; se conservaron las fichas de ${path.relative(ROOT, REFERENCE)}.`);
   if (unresolved.length) console.warn(`Aviso: ${unresolved.length} FK(s) refieren tablas ausentes en el DDL: ${unresolved.join('; ')}`);
 }

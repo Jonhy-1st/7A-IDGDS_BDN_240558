@@ -1,7 +1,7 @@
 <!-- generado por generar_diccionario_interactivo.js -->
 # Tabla `tbd_address_components`
 
-Fuente: `Respaldo_240558_final.sql`, líneas 2325–2339. SHA-256: `8b5679bd4606df2a2f9e6f461eeaac2ee6b93f0101e36ef72d645c0f0a5e7df1`.
+Fuente: `Respaldo_240558_actual_20261202.sql`, líneas 2326–2340. SHA-256: `aa3c6ed66bbc3885985b1f3d1f1f1fb0a47fae40a143a14c8a947cc5c8b951b5`.
 ## Para qué sirve
 
 Divide un domicilio en partes estructuradas, como componentes geográficos o administrativos. Se relaciona con tb_user_addresses y permite anidar una parte dentro de otra mediante su referencia a sí misma.

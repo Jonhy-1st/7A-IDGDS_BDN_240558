@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "erd",
+  "quality": "standard",
+  "specification": {
+    "path": "C:\\Users\\ti_la\\7A-IDGDS_BDN_240558\\.archify\\erd-db-test-20261202-173000\\candidate.json",
+    "sha256": "3141b9c1323093551b0b49f34fdb1c14094f8e8ffe9361752e9476d9994077b1",
+    "bytes": 40562
+  },
+  "artifact": {
+    "path": "C:\\Users\\ti_la\\7A-IDGDS_BDN_240558\\docs\\diagrama\\index.html",
+    "sha256": "9daa10aad4650424242dfb9f4907581f86ccb033fc117b3ad22bc4d6a68c445d",
+    "bytes": 1027801
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\ti_la\\7A-IDGDS_BDN_240558\\.archify\\erd-db-test-20261202-173000\\review-3\\index.finalize.json",
+    "summaryReceipt": "C:\\Users\\ti_la\\7A-IDGDS_BDN_240558\\.archify\\erd-db-test-20261202-173000\\review-3\\index.finalize-summary.json",
+    "browserCheckReceipt": "C:\\Users\\ti_la\\7A-IDGDS_BDN_240558\\.archify\\erd-db-test-20261202-173000\\review-3\\index.browser-check.json"
+  },
+  "update": {
+    "status": "update_available",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.3.4",
+    "releaseNotes": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+    "severity": "normal",
+    "summary": "Defaults Explainer to lightweight offer mode with opt-in proactive and opt-out on-demand, and links contributor card replies to archify.si.",
+    "checkedAt": "2026-12-02T23:33:13.400Z",
+    "source": "cache",
+    "noticeRequired": true,
+    "noticeText": "Archify update: 3.2.0 → 3.3.4. A previous check at 2026-12-02T23:33:13.400Z found a newer release. Release notes: https://github.com/tt-a1i/archify/releases/tag/v3.3.4. Would you like me to update Archify?",
+    "eventKey": "archify@sha256:5fe3dc8ea44ba520fb85bdd7ab7f0ceff6ee8c8957eef91d6540dc947d8c5f99"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 5627,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  },
+  "visualReviewRecommendation": {
+    "action": "inspect-route-readability",
+    "signals": {
+      "routesOverSuggestedBends": 2
+    },
+    "reason": "Automated gates passed, but crossings or detours still need perceptual review before claiming visual quality.",
+    "affectedRoutes": {
+      "crossings": [],
+      "detours": [
+        {
+          "relationship": {
+            "id": "fk_2",
+            "from": "tb_carts",
+            "to": "tb_users",
+            "label": "",
+            "collectionIndex": 1,
+            "artifactIndex": 2
+          },
+          "bends": 3,
+          "stretch": 1.029
+        },
+        {
+          "relationship": {
+            "id": "fk_10",
+            "from": "tb_refunds",
+            "to": "tb_order_cancellations",
+            "label": "",
+            "collectionIndex": 9,
+            "artifactIndex": 10
+          },
+          "bends": 3,
+          "stretch": 1.052
+        }
+      ],
+      "truncated": false
+    },
+    "repair": "Advisory only: this mode places or routes these relationships itself. Report them; do not remove relationships or meaning to reduce crossings."
+  }
+}

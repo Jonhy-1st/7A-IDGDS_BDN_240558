@@ -1,7 +1,7 @@
 <!-- generado por generar_diccionario_interactivo.js -->
 # Tabla `tbd_wishlist_products`
 
-Fuente: `Respaldo_240558_final.sql`, líneas 3474–3482. SHA-256: `8b5679bd4606df2a2f9e6f461eeaac2ee6b93f0101e36ef72d645c0f0a5e7df1`.
+Fuente: `Respaldo_240558_actual_20261202.sql`, líneas 3476–3484. SHA-256: `aa3c6ed66bbc3885985b1f3d1f1f1fb0a47fae40a143a14c8a947cc5c8b951b5`.
 ## Para qué sirve
 
 Relaciona los productos que una persona desea guardar para después. Vincula la cuenta con el producto y evita confundir la lista de deseos con el carrito de compra.
@@ -11,7 +11,7 @@ Los datos siguientes transcriben propiedades visibles en el DDL del respaldo; no
 ## Resumen DDL
 
 - Columnas: 3.
-- Filas encontradas en sentencias INSERT de este respaldo: 0.
+- Filas encontradas en sentencias INSERT de este respaldo: 1.
 - Claves primarias / índices: 2.
 - Claves foráneas: 2.
 - Restricciones CHECK: 0.

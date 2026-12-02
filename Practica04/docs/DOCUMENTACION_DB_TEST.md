@@ -1,7 +1,7 @@
 # Diccionario técnico de `db_test`
 
-Fuente: respaldo SQL [Respaldo_240558_final.sql](../backups/Respaldo_240558_final.sql).
-Huella SHA-256 del archivo: `8b5679bd4606df2a2f9e6f461eeaac2ee6b93f0101e36ef72d645c0f0a5e7df1`.
+Fuente: respaldo SQL local `Respaldo_240558_actual_20261202.sql`; el archivo completo no se publica porque contiene datos de cuenta.
+Huella SHA-256 del archivo: `aa3c6ed66bbc3885985b1f3d1f1f1fb0a47fae40a143a14c8a947cc5c8b951b5`.
 - Este documento se genera desde el respaldo indicado. Sus conteos describen ese archivo, no una consulta en vivo.
 Esta ficha resume exclusivamente declaraciones y sentencias encontradas en ese respaldo. No documenta reglas funcionales que no estén expresadas en el DDL.
 
@@ -9,7 +9,7 @@ Esta ficha resume exclusivamente declaraciones y sentencias encontradas en ese r
 
 - Base indicada por el dump: `db_test`.
 - Tablas: 27; columnas: 234; claves foráneas declaradas: 34.
-- Filas en sentencias `INSERT` del dump: 123820. Este conteo no representa el estado actual de una instancia.
+- Filas en sentencias `INSERT` del dump: 123844. Este conteo no representa el estado actual de una instancia.
 - Objetos nombrados en el archivo: 43 vistas, 85 triggers, 21 procedimientos y 2 funciones.
 - Referencias FK con tabla destino también declarada: 34; con tabla destino ausente en el respaldo: 0.
 
@@ -19,7 +19,7 @@ Esta ficha resume exclusivamente declaraciones y sentencias encontradas en ese r
 |---|---:|---:|---:|---:|
 | [`tb_buyer_orders`](diccionario/tb_buyer_orders.md) | 9 | 8 | 2 | 1 |
 | [`tb_carts`](diccionario/tb_carts.md) | 6 | 8 | 3 | 1 |
-| [`tb_logs`](diccionario/tb_logs.md) | 9 | 63970 | 1 | 0 |
+| [`tb_logs`](diccionario/tb_logs.md) | 9 | 63982 | 1 | 0 |
 | [`tb_order_cancellations`](diccionario/tb_order_cancellations.md) | 11 | 1 | 6 | 3 |
 | [`tb_payment_transactions`](diccionario/tb_payment_transactions.md) | 7 | 36 | 3 | 1 |
 | [`tb_payments`](diccionario/tb_payments.md) | 15 | 13 | 5 | 2 |
@@ -33,17 +33,17 @@ Esta ficha resume exclusivamente declaraciones y sentencias encontradas en ese r
 | [`tb_users`](diccionario/tb_users.md) | 9 | 10025 | 3 | 0 |
 | [`tbc_categories`](diccionario/tbc_categories.md) | 7 | 100 | 3 | 1 |
 | [`tbc_payment_methods_types`](diccionario/tbc_payment_methods_types.md) | 6 | 5 | 2 | 0 |
-| [`tbc_payment_methods_types_res`](diccionario/tbc_payment_methods_types_res.md) | 4 | 0 | 1 | 0 |
+| [`tbc_payment_methods_types_res`](diccionario/tbc_payment_methods_types_res.md) | 4 | 5 | 1 | 0 |
 | [`tbd_address_components`](diccionario/tbd_address_components.md) | 8 | 12 | 3 | 2 |
 | [`tbd_cancellation_items`](diccionario/tbd_cancellation_items.md) | 5 | 1 | 1 | 0 |
 | [`tbd_cart_items`](diccionario/tbd_cart_items.md) | 5 | 33 | 2 | 2 |
 | [`tbd_order_items`](diccionario/tbd_order_items.md) | 9 | 33 | 3 | 2 |
-| [`tbd_orders`](diccionario/tbd_orders.md) | 9 | 0 | 1 | 0 |
+| [`tbd_orders`](diccionario/tbd_orders.md) | 9 | 6 | 1 | 0 |
 | [`tbd_products_categories`](diccionario/tbd_products_categories.md) | 5 | 9544 | 2 | 2 |
 | [`tbd_return_items`](diccionario/tbd_return_items.md) | 5 | 1 | 1 | 0 |
 | [`tbd_user_payment_methods`](diccionario/tbd_user_payment_methods.md) | 12 | 7 | 4 | 2 |
 | [`tbd_users_offer_products`](diccionario/tbd_users_offer_products.md) | 8 | 14967 | 3 | 1 |
-| [`tbd_wishlist_products`](diccionario/tbd_wishlist_products.md) | 3 | 0 | 2 | 2 |
+| [`tbd_wishlist_products`](diccionario/tbd_wishlist_products.md) | 3 | 1 | 2 | 2 |
 
 ## Para qué sirve cada tabla
 

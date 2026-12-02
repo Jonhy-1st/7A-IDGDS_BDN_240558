@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "receiptId": "acdb158c-e732-4c59-bdd1-99f488f59257",
+  "receiptId": "2a4e2103-da0c-421f-8f43-9e699580dfb1",
   "status": "current",
   "command": "deliver",
   "type": "erd",
-  "input": "C:\\Users\\jonhy\\7A-IDGDS_BDN_240558\\.archify\\erd-respaldo-240558-final-20261121-1700\\candidate.json",
-  "output": "C:\\Users\\jonhy\\7A-IDGDS_BDN_240558\\docs\\diagrama\\index.html",
+  "input": "C:\\Users\\ti_la\\7A-IDGDS_BDN_240558\\.archify\\erd-db-test-20261202-173000\\candidate.json",
+  "output": "C:\\Users\\ti_la\\7A-IDGDS_BDN_240558\\docs\\diagrama\\index.html",
   "specification": {
-    "sha256": "4fa8489b32f0ead99ce54ce6f00ce2879520b98075220241f46560040d05a08b",
-    "bytes": 40471
+    "sha256": "3141b9c1323093551b0b49f34fdb1c14094f8e8ffe9361752e9476d9994077b1",
+    "bytes": 40562
   },
   "artifact": {
-    "sha256": "ec26c9cf4ceb602fd0daa875fe850b2d192fa44a98a24f9c92924bf8a62994a7",
-    "bytes": 1027676
+    "sha256": "9daa10aad4650424242dfb9f4907581f86ccb033fc117b3ad22bc4d6a68c445d",
+    "bytes": 1027801
   }
 }
