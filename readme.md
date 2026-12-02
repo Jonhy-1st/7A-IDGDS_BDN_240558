@@ -28,12 +28,14 @@ Cada práctica conserva sus respaldos, consultas, scripts y documentación en su
 
 La Práctica 03 también incluye la [guía sencilla de casos de compra](Practica%2003/docs/GUIA_SENCILLA_CASOS_COMPRA.md), los [procedimientos](Practica%2003/scripts/operaciones_casos_compra.sql) y el [respaldo final](Practica%2003/backups/respaldo_casos_compra_final.sql).
 
-Cuando GitHub Pages esté habilitado, el sitio ofrecerá ambos recursos:
+GitHub Pages publica desde la rama `master`, carpeta `/docs`. El sitio ofrece estos recursos:
 
 - [Inicio de GitHub Pages](https://jonhy-1st.github.io/7A-IDGDS_BDN_240558/)
 - [Diccionario interactivo](docs/diccionario.html)
 - [Diagrama interactivo](docs/diagrama/)
+- [Inicio del modelo de Practica 04](docs/index.html)
+- [Documentacion del esquema](docs/index.html)
 - [Procedimiento y reporte de categorización de productos](Practica%2003/docs/CATEGORIZACION_PRODUCTOS.md)
 
-Para habilitarlo, en **Settings → Pages** selecciona **Deploy from a branch**, la rama `master` y la carpeta `/docs`, y guarda. Publica esta carpeta en `master`; GitHub mostrará la URL del sitio en esa misma sección. Los enlaces anteriores de Pages funcionarán una vez que termine el primer despliegue.
+El diccionario y el diagrama de Practica 04 se regeneraron desde el respaldo local del 2 de diciembre de 2026. El respaldo completo no se publica porque incluye datos personales y hashes.
 Abre la carpeta de cada práctica para consultar sus respaldos, consultas, scripts e instrucciones.
