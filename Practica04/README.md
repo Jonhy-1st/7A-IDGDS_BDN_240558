@@ -10,7 +10,7 @@ sentencias `INSERT`. El conteo corresponde al respaldo y no a una consulta en vi
 
 ## Congreso NEXT UTXJ 2026
 
-- [Abrir línea del tiempo del congreso](Congreso/linea_tiempo_congreso.html): recorrido visual por las actividades y fotografías documentadas.
+- [Abrir línea del tiempo del congreso](../Congreso/linea_tiempo_congreso.html): recorrido visual por las actividades y fotografías documentadas.
 
 ## Diccionario de datos
 
