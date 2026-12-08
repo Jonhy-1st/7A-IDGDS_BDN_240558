@@ -49,6 +49,7 @@
     .photos.four img{height:158px}
     .source{margin:16px 0 0;padding:12px 14px;border-left:3px solid #9ccfc2;background:#f4faf8;color:#52666a;font-size:11px;line-height:1.55}.footnote{margin:24px 0 0;padding:15px 17px;border:1px solid #e4e9e8;border-radius:12px;background:#fff;color:#68777b;font-size:11px;line-height:1.6}
     .footnote strong{color:#34474d}
+    .quick-link{display:inline-block;margin-bottom:12px;padding:8px 12px;border-radius:999px;background:#168875;color:white;text-decoration:none;font-size:12px;font-weight:800}.quick-link:hover{background:#106b5d}
     footer{padding:19px 0 28px;border-top:1px solid var(--line);color:#879397;font-size:10px}
     @media(max-width:720px){.intro{align-items:start;flex-direction:column}.key{white-space:normal}.photos.four{grid-template-columns:repeat(2,minmax(0,1fr))}.photos.four img{height:190px}.agenda-heading{align-items:start;flex-direction:column}.agenda-day ul{grid-template-columns:1fr}}
     @media(max-width:480px){.wrap{width:min(100% - 26px,1120px)}.hero-inner{padding-block:42px 38px}.timeline{padding-left:24px}.milestone:before{left:-22px}.timeline:before{left:5px}.cardbody{padding:17px}.photos,.photos.four{grid-template-columns:1fr 1fr;gap:8px}figure img,.photos.four img{height:135px}h3{font-size:17px}}
@@ -66,8 +67,9 @@
     </div>
   </section>
   <main class="wrap">
+    <p><a class="quick-link" href="#linea-tiempo">Ir directo a la línea del tiempo ↓</a></p>
     <div class="intro"><div><h2>Momentos documentados</h2><p>La fecha exacta se muestra solo cuando se puede contrastar con el programa incluido en el material de referencia.</p></div><div class="key"><i aria-hidden="true"></i>hito documentado</div></div>
-    <section class="timeline" aria-label="Línea del tiempo del congreso">
+    <section class="timeline" id="linea-tiempo" aria-label="Línea del tiempo del congreso">
       <article class="milestone">
         <div class="date">23–27 de noviembre de 2026 <span>periodo del congreso</span></div>
         <div class="card"><div class="cardbody">
@@ -153,6 +155,7 @@
         </div></div>
       </article>
     </section>
+    <section class="footnote" aria-label="Reflexión personal"><strong>Mi conclusión:</strong> Me gustó ver el software desde la perspectiva de las personas que lo usan. Un proyecto puede estar bien programado y aun así no resolver su necesidad principal.<br><br><strong>Punto de interés:</strong> Me llamó la atención cómo la inteligencia artificial puede ayudar en áreas tan distintas, como el desarrollo de software, la salud y la toma de decisiones.<br><br><strong>Mi meta personal:</strong> Quiero aprender a crear soluciones que no solo funcionen bien, sino que también sean fáciles de usar y respondan a lo que las personas realmente necesitan.</section>
     <aside class="footnote"><strong>Nota de verificación:</strong> la agenda incorporada al ejemplo se usa solo para completar el horario de la conferencia que coincide con el título de la fotografía. Las demás imágenes no indican fecha o actividad específica, así que se presentan como contexto general del periodo, sin atribuirles nombres, cargos ni títulos no visibles.</aside>
   </main>
   <footer><div class="wrap">Fuente visual: im&aacute;genes de la carpeta Congreso: congre1.jpeg a congre6.jpeg, congreso_ericka.jpeg, congre_cr7.jpeg, congre_lesly.jpeg, m04.png y m06.png. Referencia de agenda: Linea_de_Tiempo_NEXT_2026_Interactiva.html, carpeta ejemplo_linea.</div></footer>

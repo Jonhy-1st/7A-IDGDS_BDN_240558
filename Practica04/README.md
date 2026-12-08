@@ -8,6 +8,10 @@ El análisis del archivo encontró 27 tablas, 234 campos, 34 claves foráneas,
 43 vistas, 83 triggers, 21 procedimientos, 2 funciones y 123,820 filas en
 sentencias `INSERT`. El conteo corresponde al respaldo y no a una consulta en vivo.
 
+## Congreso NEXT UTXJ 2026
+
+- [Abrir línea del tiempo del congreso](Congreso/linea_tiempo_congreso.html): recorrido visual por las actividades y fotografías documentadas.
+
 ## Diccionario de datos
 
 - [Diccionario interactivo](diccionario/diccionario.html): permite buscar tablas
