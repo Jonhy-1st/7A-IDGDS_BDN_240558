@@ -34,7 +34,7 @@ GitHub Pages publica desde la rama `master`, carpeta `/docs`. El sitio ofrece es
 - [Diccionario interactivo](docs/diccionario.html)
 - [Diagrama interactivo](docs/diagrama/)
 - [Inicio del modelo de Practica 04](docs/index.html)
-- [Línea del tiempo del Congreso NEXT UTXJ 2026](docs/congreso/linea_tiempo_congreso.html)
+- [Línea del tiempo del Congreso NEXT UTXJ 2026](https://jonhy-1st.github.io/7A-IDGDS_BDN_240558/congreso/linea_tiempo_congreso.html)
 - [Documentacion del esquema](docs/index.html)
 - [Procedimiento y reporte de categorización de productos](Practica%2003/docs/CATEGORIZACION_PRODUCTOS.md)
 
