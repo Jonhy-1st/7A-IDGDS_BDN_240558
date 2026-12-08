@@ -39,4 +39,4 @@ Para habilitarlo, en **Settings → Pages** selecciona **Deploy from a branch**,
 Abre la carpeta de cada práctica para consultar sus respaldos, consultas, scripts e instrucciones.
 ## Línea del tiempo del Congreso NEXT UTXJ 2026
 
-- [Abrir línea del tiempo](Congreso/linea_tiempo_congreso.html): recorrido visual por las actividades y fotografías documentadas.
+- [Abrir línea del tiempo](docs/congreso/linea_tiempo_congreso.html): recorrido visual por las actividades y fotografías documentadas.
